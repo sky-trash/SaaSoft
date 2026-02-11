@@ -9,7 +9,7 @@ export interface AccountLabel {
 export interface Account {
   id: string;
   labelInput: string;
-  labels: AccountLabel[];
+  labels: { text: string }[]; // Массив объектов для меток
   type: "LDAP" | "Local";
   login: string;
   password: string | null;
